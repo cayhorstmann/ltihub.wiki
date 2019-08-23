@@ -48,7 +48,7 @@ Connect to it and run
     apt-get install wget unzip openjdk-8-jdk mercurial sbt
     
     sudo su ubuntu
-    hg clone https://bitbucket.org/cayhorstmann/ltihub        
+    git clone https://github.com/cayhorstmann/ltihub        
     cd ltihub
     sbt stage
 

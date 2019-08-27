@@ -31,7 +31,7 @@ Follow the directions in the LTIHub description at http://horstmann.com/ltihub/#
 
 Be sure to pick YOUR LTI instance, `https://play.codecheck.ws/lti-ch/assignment` if your initials are `ch`. 
 
-You should have been given a consumer key/shared secret. Use those. Click on Save Assignment, then view the assignment. You should be given the configuration screen. You can safely use those two sample question URLs.
+You should have been given a consumer key/shared secret. Use those. Click on Save and Display. You should be given the configuration screen. You can safely use those two sample question URLs from the instructions.
 
 # Coding process
 
@@ -54,7 +54,9 @@ sbt run
 
 Now connect to your instance of LTIHub from iLearn. You should see any logging messages in the terminal window.
 
-# TODO Debugging in the browser
+# Debugging in the browser
+
+As a student or teacher, log into iLearn and get to the point where you are about to click on an assignment. Then open the browser development tools and click the Networking tab. Click on the link to open the assignment. In the networking display, look for the request that is a POST to play-ch.codecheck.ws (with your initials), and select it. Look at the request parameters. That's what LTIHub receives. 
 
 # TODO Stackdriver logging
 
